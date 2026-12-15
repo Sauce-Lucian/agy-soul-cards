@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T12:16:06.000Z",
+  "updatedAt": "2026-12-15T10:41:04.000Z",
   "entries": {
     "characters/gemineko": {
-      "likes": 0,
+      "likes": 1,
       "adopts": 0,
       "comments": 0,
       "discussionNumber": 1,
@@ -15,6 +15,13 @@
       "comments": 0,
       "discussionNumber": 3,
       "discussionUrl": "https://github.com/SparkBubble/agy-soul-cards/discussions/3"
+    },
+    "characters/reed-loughshinny": {
+      "likes": 0,
+      "adopts": 0,
+      "comments": 0,
+      "discussionNumber": 6,
+      "discussionUrl": "https://github.com/SparkBubble/agy-soul-cards/discussions/6"
     }
   }
 }

@@ -5,6 +5,15 @@
 - Languages / 语言
 - Description / 简介
 
+### Fan cards only / 仅同人卡填写
+
+- Original work and character / 原作与角色
+- License and scope / 许可协议与适用范围
+
+In `meta.json`, identify the work and character as an unofficial fan adaptation in `inspirations`. Limit `license` to your own contributions and exclude the original character, setting and third-party materials.
+
+请在 `meta.json` 的 `inspirations` 中注明原作、角色名及「非官方同人卡」，在 `license` 中限定原创内容的许可范围，排除原作角色、世界观及第三方素材。
+
 ## Checklist / 投稿检查
 
 - [ ] I have permission to share the card and any artwork. / 我有权分享角色卡和所附头像。

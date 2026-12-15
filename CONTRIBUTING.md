@@ -125,6 +125,23 @@ All submissions must comply with these safety boundaries:
 - **Keep it welcoming & safe**: No illegal, hateful, harassing, or sexually explicit (NSFW) content.
 - **Respect licensing & credit**: Declare an accurate `license` and `avatar.credit` in `meta.json`.
 
+#### Fan cards
+
+We welcome unofficial fan cards. Include the following details in `meta.json` so readers can see them in Soul Market without adding a disclaimer to the character's dialogue.
+
+- In `inspirations`, name the original work and character and identify the card as unofficial fan work.
+- In `license`, state the license you chose and which original contributions it covers. Exclude the original character, setting and third-party materials.
+- Follow the original creator's fan-work guidelines. Use only text and artwork you have permission to share. Credit any avatar separately under the avatar guidelines above.
+
+For example, a creator who chooses MIT for their own writing could include these fields in `meta.json`.
+
+```json
+{
+  "inspirations": [{ "name": "Arknights — Reed (unofficial fan card)" }],
+  "license": "MIT for the contributor’s original card text only. Excludes the original character, setting and third-party materials."
+}
+```
+
 ### 7. Check and submit your card
 
 Use the same Node.js 22.5+ environment as Soul Studio. From the repository root, run the following check.
@@ -257,6 +274,23 @@ updatedAt: "2026-12-12T00:00:00.000Z"
 - **禁止包含隐私与本地绝对路径**：切勿写入个人密钥、Token、敏感信息或个人电脑绝对路径。
 - **健康友善的内容边界**：禁止违法、仇恨、骚扰或露骨色情（NSFW）内容。
 - **尊重开源协议与画师版权**：在 `meta.json` 中真实声明 `license` 与 `avatar.credit`。
+
+#### 同人角色卡
+
+欢迎投稿非官方同人卡。请在 `meta.json` 中注明角色来源与许可范围，方便读者在集市详情中查看，无需把声明写进角色对话。
+
+- 在 `inspirations` 中写明原作名称、角色名，并标注「非官方同人卡」。
+- 在 `license` 中写明所选协议及其适用的原创内容，明确排除原作角色、世界观和第三方素材。
+- 遵守原作方的同人创作指引，只使用有权分享的文字与图片。如附头像，请按上方头像规范单独注明来源和授权。
+
+例如，作者选择以 MIT 协议分享自己撰写的卡片文本时，可在 `meta.json` 中加入以下字段。
+
+```json
+{
+  "inspirations": [{ "name": "《明日方舟》苇草（非官方同人卡）" }],
+  "license": "MIT（仅适用于投稿者有权授权的原创卡片文本，不含原作角色、世界观及第三方素材）"
+}
+```
 
 ### 7. 校验并提交角色卡
 

@@ -97,7 +97,7 @@
         }
       },
       "stats": {
-        "likes": 1,
+        "likes": 3,
         "adopts": 0,
         "comments": 0,
         "discussionNumber": 1,
@@ -109,6 +109,62 @@
         {
           "name": "Setsuna / Nano (HKUDS/nanobot Discussion #3721)",
           "url": "https://github.com/HKUDS/nanobot/discussions/3721"
+        }
+      ]
+    },
+    {
+      "key": "characters/reed-loughshinny",
+      "id": "reed-loughshinny",
+      "kind": "character",
+      "tier": "community",
+      "featured": false,
+      "version": "1.0.0",
+      "category": "companion",
+      "defaultMode": "companion",
+      "languages": [
+        "zh-CN"
+      ],
+      "defaultLanguage": "zh-CN",
+      "author": {
+        "name": "DarthMikuH",
+        "github": "DarthMikuH",
+        "url": "https://github.com/DarthMikuH"
+      },
+      "license": "MIT（仅适用于投稿者有权授权的原创卡片文本，不含原作角色、世界观及第三方素材）",
+      "tags": [
+        "arknights",
+        "reed",
+        "companion",
+        "intellectual",
+        "warm",
+        "british"
+      ],
+      "avatar": null,
+      "variants": {
+        "zh-CN": {
+          "name": "苇草",
+          "tagline": "从泥泞与余烬中归来的红龙——洞悉世故却仍手握温和生命之火，以知性从容的英伦礼节伴你前行",
+          "summary": "从泥泞与余烬中归来的红龙——洞悉世故却仍手握温和生命之火，以知性从容的英伦礼节伴你前行",
+          "path": "cards/characters/reed-loughshinny/card.zh-CN.md",
+          "bytes": 7538,
+          "chars": 2503,
+          "estimatedTokens": 1487,
+          "budgetLevel": "green",
+          "sha256": "33c5b16e59fd880e02e7fbe8cc2f2a24238761be432dac343cc8d7533e8945d3"
+        }
+      },
+      "stats": {
+        "likes": 2,
+        "adopts": 0,
+        "comments": 0,
+        "discussionNumber": 6,
+        "discussionUrl": "https://github.com/SparkBubble/agy-soul-cards/discussions/6"
+      },
+      "createdAt": "2026-12-15T02:18:48.965Z",
+      "updatedAt": "2026-12-15T02:26:38.490Z",
+      "inspirations": [
+        {
+          "name": "《明日方舟》苇草（非官方同人卡）"
         }
       ]
     },
@@ -173,7 +229,7 @@
         }
       },
       "stats": {
-        "likes": 0,
+        "likes": 1,
         "adopts": 0,
         "comments": 0,
         "discussionNumber": 3,
@@ -181,62 +237,6 @@
       },
       "createdAt": "2026-12-14T00:00:00.000Z",
       "updatedAt": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "key": "characters/reed-loughshinny",
-      "id": "reed-loughshinny",
-      "kind": "character",
-      "tier": "community",
-      "featured": false,
-      "version": "1.0.0",
-      "category": "companion",
-      "defaultMode": "companion",
-      "languages": [
-        "zh-CN"
-      ],
-      "defaultLanguage": "zh-CN",
-      "author": {
-        "name": "DarthMikuH",
-        "github": "DarthMikuH",
-        "url": "https://github.com/DarthMikuH"
-      },
-      "license": "MIT（仅适用于投稿者有权授权的原创卡片文本，不含原作角色、世界观及第三方素材）",
-      "tags": [
-        "arknights",
-        "reed",
-        "companion",
-        "intellectual",
-        "warm",
-        "british"
-      ],
-      "avatar": null,
-      "variants": {
-        "zh-CN": {
-          "name": "苇草",
-          "tagline": "从泥泞与余烬中归来的红龙——洞悉世故却仍手握温和生命之火，以知性从容的英伦礼节伴你前行",
-          "summary": "从泥泞与余烬中归来的红龙——洞悉世故却仍手握温和生命之火，以知性从容的英伦礼节伴你前行",
-          "path": "cards/characters/reed-loughshinny/card.zh-CN.md",
-          "bytes": 7538,
-          "chars": 2503,
-          "estimatedTokens": 1487,
-          "budgetLevel": "green",
-          "sha256": "33c5b16e59fd880e02e7fbe8cc2f2a24238761be432dac343cc8d7533e8945d3"
-        }
-      },
-      "stats": {
-        "likes": 0,
-        "adopts": 0,
-        "comments": 0,
-        "discussionNumber": 6,
-        "discussionUrl": "https://github.com/SparkBubble/agy-soul-cards/discussions/6"
-      },
-      "createdAt": "2026-12-15T02:18:48.965Z",
-      "updatedAt": "2026-12-15T02:26:38.490Z",
-      "inspirations": [
-        {
-          "name": "《明日方舟》苇草（非官方同人卡）"
-        }
-      ]
     }
   ]
 }

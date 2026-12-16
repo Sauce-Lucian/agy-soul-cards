@@ -64,8 +64,24 @@ jobs:
           done
           exit 1
 
+      - name: Check published index even when stats are unchanged
+        id: verify
+        if: github.event_name == 'schedule' && steps.commit.outputs.changed != 'true'
+        run: |
+          url="https://sparkbubble.github.io/agy-soul-cards/index.json?check=${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          if ! curl --fail --silent --show-error --location --retry 2 --max-time 15 \
+            --output "$RUNNER_TEMP/published.json" "$url"; then
+            echo "::warning::Cannot read the published catalog. Requesting a fresh deployment."
+          elif cmp -s index.json "$RUNNER_TEMP/published.json"; then
+            echo "Published index matches the catalog."
+            exit 0
+          else
+            echo "::warning::Published index differs from the catalog. Requesting a fresh deployment."
+          fi
+          echo "redeploy=true" >> "$GITHUB_OUTPUT"
+
       - name: Trigger GitHub Pages deployment
-        if: github.event_name != 'schedule' || steps.commit.outputs.changed == 'true'
+        if: github.event_name != 'schedule' || steps.commit.outputs.changed == 'true' || steps.verify.outputs.redeploy == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run deploy-pages.yml --repo "${{ github.repository }}" --ref main

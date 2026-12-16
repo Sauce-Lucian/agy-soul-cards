@@ -104,7 +104,7 @@ Each language file uses JSON-quoted YAML frontmatter (`schemaVersion`, `id`, `ki
 Soul Market supports community upvotes, discussion threads, and popularity sorting **without running any backend server or database**:
 
 1. Each catalog card automatically gets a dedicated GitHub Discussion titled `[Card] characters/<id> — <Display Name>` (created by `scripts/ensure-card-discussions.mjs`).
-2. [Catalog sync](./.github/workflows/sync-stats.yml) runs on pushes to main, every six hours and on manual dispatch. It creates missing Discussions, syncs stats and builds the index using existing stats if Discussions are unavailable. The bot commits changed data and deploys Pages on pushes or data changes.
+2. [Catalog sync](./.github/workflows/sync-stats.yml) runs on pushes to main, every six hours and on manual dispatch. It creates missing Discussions, syncs stats and builds the index using existing stats if Discussions are unavailable. The bot commits changed data and deploys Pages on pushes or data changes. Each scheduled run also compares the published index with the local build when stats are unchanged. A stale or unreachable index triggers deployment. If the Pages deployment step fails, it retries once after 30 seconds.
 3. The sync script aggregates Discussion upvotes/reactions (`likes`) and `comments` into tracked `stats.json` and rebuilds `index.json`.
 4. The `adopts` counter in `stats.json` / `index.json` is reserved for optional future edge analytics.
 

@@ -104,7 +104,7 @@ agy-soul-cards/
 人格集市无需任何后端服务器或数据库，即可实现社区点赞、讨论与热度排序：
 
 1. 每张目录卡片会自动拥有一条标题为 `[Card] characters/<id> — <展示名>` 的专属 **GitHub Discussion**（由 `scripts/ensure-card-discussions.mjs` 自动创建并保证幂等不重复）。
-2. [集市同步工作流](./.github/workflows/sync-stats.yml) 在更新 main 时、每六小时或手动触发时运行。它补建讨论帖、同步统计并生成索引。讨论区暂时不可用时会沿用已有统计。索引或统计有变化时由机器人提交，推送至 main 或生成数据变化后发布 Pages。
+2. [集市同步工作流](./.github/workflows/sync-stats.yml) 在更新 main 时、每六小时或手动触发时运行。它补建讨论帖、同步统计并生成索引。讨论区暂时不可用时会沿用已有统计。索引或统计有变化时由机器人提交，推送至 main 或生成数据变化后发布 Pages。定时同步时，即使统计没有变化，也会比对线上索引和本地构建结果。索引不一致或无法读取时会重新发布。Pages 部署步骤失败后会等待 30 秒再重试一次。
 3. 统计脚本聚合各条 Discussion 的点赞/表情回应数（`likes`）与评论数（`comments`），更新仓库中的 `stats.json` 并重新构建 `index.json`。
 4. `stats.json` 与 `index.json` 中预留了 `adopts` 字段，供未来可选的边缘统计扩展使用。
 

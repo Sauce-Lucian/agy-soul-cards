@@ -16,8 +16,8 @@
   },
   "avatar": {
     "file": "avatar.webp",
-    "credit": "酱油君 (AI-generated)",
-    "creditNote": "由酱油君使用 AI 生成的角色头像（MIT）"
+    "credit": "@酱油君 (AI-generated)",
+    "creditNote": "Original AI-generated character avatar created by sauce(MIT)"
   },
   "license": "MIT",
   "tags": [
@@ -29,7 +29,7 @@
   ],
   "inspirations": [
     {
-      "name": "钢铁之躯"
+      "name": "超人:钢铁之躯"
     }
   ],
   "summary": {
